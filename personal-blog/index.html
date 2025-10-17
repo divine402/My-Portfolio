@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Personal Blog</title>
+    <link rel="stylesheet" href="css/style.css">
+
+    
+    <!-- Google font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bitcount+Single+Ink:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+
+    <!-- bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+</head>
+<body>
+    <!-- sticky navbar -->
+    <!-- <header class="navbar">
+        <h1>My Blog</h1>
+        <nav>
+            <ul class="nav-links">
+                
+                <li><a href="#hero">Home</a></li>
+                
+                <li><a href="#featured">Featured</a></li>
+                
+                <li><a href="#gallery">Gallery</a></li>
+
+                <li><a href="#footer">Contacts</a></li>
+            </ul>
+        </nav>
+    </header> -->
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+    <div class="container-fluid">
+        <a class="navbar-brand" href="#">My blog</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="navbarNav">
+        <ul class="navbar-nav">
+            <li class="nav-item">
+            <a class="nav-link active" aria-current="page" href="#hero">Home</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#featured">Featured</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#gallery">Gallery</a>
+            </li>
+            <li class="nav-item">
+            <a class="nav-link" href="#footer">Contacts</a>
+            </li>
+        </ul>
+        </div>
+    </div>
+    </nav>
+
+    <!-- hero section -->
+     <section id="hero" class="hero-text">
+        <h2>Welcome to my blog</h2>
+        <p>sharing stories, tutorials, and thoughts on web development</p>
+
+     </section>
+
+     <!-- featured post -->
+      <section id="featured" class="featured">
+        <h2>Featured posts</h2>
+        <div class="card-container">
+            <div class="card">
+                <img src="image/stock photo.avif" alt="post 1">
+                <h3>Getting started with css.</h3>
+                <p>learn the basics of styling your webpage with css.</p>
+
+            </div>
+
+            <div class="card">
+                <img src="image/web-dev photo.avif" alt="post 2">
+                <h3>Understanding flexbox</h3>
+                <p>Master the magic of flexbox with responsive design.</p>
+            </div>
+
+        </div>
+
+      </section>
+
+      <!-- responsive photo gallery -->
+      <section id="gallery" class="gallery">
+        <h2>Photo Gallery</h2>
+        <div class="gallery-container">
+            <img src="image/stock photo.avif" alt="Gallery 1">
+            <img src="image/photo-1559028012-481c04fa702d.avif" alt="Gallery 2">
+            <img src="image/web-dev photo.avif" alt="Gallery 3">
+            <img src="image/premium_photo-1678565869434-c81195861939.avif" alt="Gallery 4">
+        </div>
+        
+      </section>
+
+      <!-- blog homepage section -->
+       <section class="blog-grid">
+          <div class="post">Post 1: Css colours</div>
+          <div class="post">Post 2: Fonts and Typography </div>
+          <div class="post">Post 3: Box Model Explained</div>
+          <div class="post">Post 4: Grid Layout</div>
+       </section>
+
+      <footer id="footer">
+         &copy;2025 my blog. All rights reserved.
+      </footer>
+
+    <!-- bootstrap js bundle CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+
+</body>
+</html>

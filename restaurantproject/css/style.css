@@ -1,0 +1,29 @@
+body{
+    font-family: Arial, sans-serif, serif;
+    background-color: #fff8f0;
+    /* margin deals with the outter box while padding deals with things inside the box
+    the first value works for the top and bottom margin while the second value works for the left and right margin or padding*/
+    margin: 20px;
+    padding: 0;
+    color: #333;
+}
+header {
+    text-align: center;
+    margin-bottom: 20;
+}
+img {
+    border-radius: 5%;
+}
+section {
+    margin-bottom: 20px;
+}
+h2 {
+    color: #b22222;
+    border-bottom: 2px dashed #d2691e;
+    padding-bottom: 5px;
+}
+ul {
+    list-style-type: square;
+    margin-left: 20px;
+    padding-left: 20px;
+}
